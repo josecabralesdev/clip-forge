@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ClipForge
+Name[es]=ClipForge Editor de Video
+Comment=Editor de Video optimizado para Linux Mint
+Comment[es]=Editor de Video ligero y potente para Linux Mint
+Exec=python3 /opt/clipforge/main.py
+Icon=/opt/clipforge/assets/logo.png
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;GTK;
+Keywords=video;editor;cut;trim;timeline;
+MimeType=video/mp4;video/avi;video/mkv;video/webm;audio/mp3;audio/wav;image/jpeg;image/png;
+StartupNotify=true
+StartupWMClass=ClipForge
